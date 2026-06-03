@@ -42,8 +42,11 @@ flowchart LR
 PaliGemma 3B fine-tuned on the CORD-v2 dataset using QLoRA 4-bit quantization to fit on a single T4 GPU. Trained for 100 steps, best checkpoint at step 100 with val loss 0.0865.
 
 > ![Loss curve](images/image-4.png)
+
 > *Training loss over 100 steps — W&B*
+
 > ![Loss curve](images/image-5.png)
+
 > *Validation loss over 100 steps — W&B*
 
 The model learns to take a receipt image and output JSON with this shape:
@@ -78,7 +81,7 @@ The model weights alone take 7–8 minutes to download on first run. Inference o
 
 For full inference on a real receipt, the Kaggle notebook runs the complete pipeline on a T4 without the timeout issue.
 
-🔗 [Run inference on Kaggle](https://www.kaggle.com/code/ilaa15/smart-receipt)
+🔗 [Run inference on Kaggle - https://www.kaggle.com/code/ilaa15/smart-receipt](https://www.kaggle.com/code/ilaa15/smart-receipt)
 
 ---
 
