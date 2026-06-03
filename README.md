@@ -12,9 +12,10 @@ This project fine-tunes a vision language model on real receipt images, extracts
 
 ## Live demo
 
-🔗 [Try it here](https://huggingface.co/spaces/ilaa-1505/receiptiq)
+🔗 [https://huggingface.co/spaces/ilaa-1505/receiptiq](https://huggingface.co/spaces/ilaa-1505/receiptiq)
 
 > [![Demo](images/image.png)](https://youtu.be/mw-os0iv87w)
+
 > *Click to watch the demo*
 
 ---
@@ -65,9 +66,9 @@ The model learns to take a receipt image and output JSON with this shape:
 
 The extracted JSON goes to LLaMA 3.3 70B via Groq along with your question. It reads the receipt data and answers directly: totals, breakdowns, percentages, whatever you ask.
 
-> ![alt text](image-1.png)
-> ![alt text](image-2.png)
-> ![alt text](image-3.png)
+> ![alt text](images/image-1.png)
+> ![alt text](images/image-2.png)
+> ![alt text](images/image-3.png)
 
 ### Demo cache
 
