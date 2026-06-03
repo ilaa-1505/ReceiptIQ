@@ -1,0 +1,34 @@
+[
+  {
+    "image": "bill1.jpg",
+    "prediction": "{\"vendor\": \"unknown\", \"items\": [{\"name\": \"FLAVOURED MOJITO\", \"count\": \"1\", \"price\": \"330.00\"}, {\"name\": \"CUCUMBER MINT\", \"count\": \"1\", \"price\": \"170.00\"}, {\"name\": \"LONG ISLAND ELEC\", \"count\": \"2\", \"price\": \"660.00\"}, {\"name\": \"CUNCHY SALAD\", \"count\": \"1\", \"price\": \"180.00\"}, {\"name\": \"ASSORTED SATAY\", \"count\": \"1\", \"price\": \"260.00\"}, {\"name\": \"TEQUILA CHICKEN\", \"count\": \"1\", \"price\": \"320.00\"}, {\"name\": \"FAJITAS CHICKEN\", \"count\": \"1\", \"price\": \"300.00\"}, {\"name\": \"SURF N TURF\", \"count\": \"1\", \"price\": \"360.00\"}], \"subtotal\": \"0\", \"tax\": \"0\", \"service\": \"0\", \"total\": \"9,000\"}"
+  },
+  {
+    "image": "bill2.jpg",
+    "prediction": "{\"vendor\": \"unknown\", \"items\": [], \"subtotal\": \"0\", \"tax\": \"0\", \"service\": \"0\", \"total\": \"85.88\"}"
+  },
+  {
+    "image": "bill3.jpg",
+    "prediction": "{\"vendor\": \"unknown\", \"items\": [{\"name\": \"Chicken Parmigiana\", \"count\": \"1\", \"price\": \"50.000\"}, {\"name\": \"Watermelon\", \"count\": \"1\", \"price\": \"18.000\"}, {\"name\": \"Small Beer Bintang\", \"count\": \"1\", \"price\": \"22.500\"}, {\"name\": \"Caesar Salad with Grilled Chicken Breast\", \"count\": \"1\", \"price\": \"38.000\"}], \"subtotal\": \"0\", \"tax\": \"11%\", \"service\": \"0\", \"total\": \"128.500\"}"
+  },
+  {
+    "image": "bill4.png",
+    "prediction": "{\"vendor\": \"unknown\", \"items\": [{\"name\": \"Veg Manchurian\", \"count\": \"1\", \"price\": \"150.00\"}, {\"name\": \"Paneer Butter Masala\", \"count\": \"2\", \"price\": \"220.00\"}, {\"name\": \"Jeera Rice\", \"count\": \"2\", \"price\": \"240.00\"}, {\"name\": \"Butter Naan\", \"count\": \"4\", \"price\": \"160.00\"}, {\"name\": \"Masala Papad\", \"count\": \"1\", \"price\": \"30.00\"}, {\"name\": \"Fresh Lime Soda\", \"count\": \"2\", \"price\": \"60.00\"}, {\"name\": \"Chocolate Brownie\", \"count\": \"2\", \"price\": \"90.00\"}], \"subtotal\": \"1,320.00\", \"tax\": \"66.00\", \"service\": \"66.00\", \"total\": \"1,452.00\"}"
+  },
+  {
+    "image": "bill5.png",
+    "prediction": "{\"vendor\": \"unknown\", \"items\": [{\"name\": \"Veg Biryani\", \"count\": \"4\", \"price\": \"360.00\"}, {\"name\": \"Veg Biryani\", \"count\": \"2\", \"price\": \"678.00\"}, {\"name\": \"Veg Biryani\", \"count\": \"2\", \"price\": \"658.00\"}, {\"name\": \"Hakka Noodles\", \"count\": \"3\", \"price\": \"538.00\"}, {\"name\": \"Hakka Noodles\", \"count\": \"1\", \"price\": \"657.00\"}], \"subtotal\": \"0\", \"tax\": \"0\", \"service\": \"0\", \"total\": \"3,769.50\"}"
+  },
+  {
+    "image": "bill6.png",
+    "prediction": "{\"vendor\": \"unknown\", \"items\": [{\"name\": \"Cappuccino\", \"count\": \"2\", \"price\": \"340.00\"}, {\"name\": \"Latte\", \"count\": \"1\", \"price\": \"210.00\"}, {\"name\": \"Hazelnut Mocha\", \"count\": \"1\", \"price\": \"240.00\"}, {\"name\": \"Blueberry Muffin\", \"count\": \"1\", \"price\": \"150.00\"}, {\"name\": \"Chocolate Brownie\", \"count\": \"1\", \"price\": \"160.00\"}, {\"name\": \"Cheese Sandwich\", \"count\": \"1\", \"price\": \"180.00\"}, {\"name\": \"Cold Coffee\", \"count\": \"1\", \"price\": \"190.00\"}], \"subtotal\": \"1,470.00\", \"tax\": \"73.50\", \"service\": \"73.50\", \"total\": \"1,617.00\"}"
+  },
+  {
+    "image": "bill7.webp",
+    "prediction": "{\"vendor\": \"unknown\", \"items\": [], \"subtotal\": \"320.00\", \"tax\": \"28.80\", \"service\": \"0\", \"total\": \"378.00\"}"
+  },
+  {
+    "image": "bill8.jpg",
+    "prediction": "{\"vendor\": \"unknown\", \"items\": [{\"name\": \"Paneer Tikka\", \"count\": \"2\", \"price\": \"240.00\"}, {\"name\": \"Butter Naan\", \"count\": \"1\", \"price\": \"90.00\"}, {\"name\": \"Masala Chai\", \"count\": \"2\", \"price\": \"60.00\"}], \"subtotal\": \"0\", \"tax\": \"0\", \"service\": \"0\", \"total\": \"450.00\"}"
+  }
+]

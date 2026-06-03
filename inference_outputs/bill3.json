@@ -1,0 +1,3 @@
+{
+  "prediction": "{\"vendor\": \"unknown\", \"items\": [{\"name\": \"Chicken Parmigiana\", \"count\": \"1\", \"price\": \"50.000\"}, {\"name\": \"Watermelon\", \"count\": \"1\", \"price\": \"18.000\"}, {\"name\": \"Small Beer Bintang\", \"count\": \"1\", \"price\": \"22.500\"}, {\"name\": \"Caesar Salad with Grilled Chicken Breast\", \"count\": \"1\", \"price\": \"38.000\"}], \"subtotal\": \"0\", \"tax\": \"11%\", \"service\": \"0\", \"total\": \"128.500\"}"
+}

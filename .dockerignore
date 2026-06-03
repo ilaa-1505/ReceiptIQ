@@ -1,0 +1,11 @@
+.git
+.gitignore
+pycache/
+*.pyc
+*.pyo
+checkpoints/
+training/
+data/
+cord/
+dataset/
+datasets/

@@ -1,0 +1,3 @@
+{
+  "prediction": "{\"vendor\": \"unknown\", \"items\": [{\"name\": \"Paneer Tikka\", \"count\": \"2\", \"price\": \"240.00\"}, {\"name\": \"Butter Naan\", \"count\": \"1\", \"price\": \"90.00\"}, {\"name\": \"Masala Chai\", \"count\": \"2\", \"price\": \"60.00\"}], \"subtotal\": \"0\", \"tax\": \"0\", \"service\": \"0\", \"total\": \"450.00\"}"
+}
