@@ -18,16 +18,15 @@ CONFIG = {
     "grad_accum_steps"   : 8,
     "epochs"             : 2,
     "lr"                 : 5e-5,
-    "checkpoint_dir"     : "/kaggle/working/checkpoints",
+    "checkpoint_dir"     : "./checkpoints",
     "eval_every_n_steps" : 5,
     "wandb_project"      : "paligemma-cord",
     "wandb_run_name"     : "qlora-stage2",
 }
 
 DATA_DIR      = "/content"
-WANDB_API_KEY = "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"   # 🔁 replace
-HF_TOKEN      = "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"        # 🔁 replace
-DRIVE_SAVE    = "/drive/MyDrive/paligemma_checkpoints"
+WANDB_API_KEY = "wandb_api_key"   #  replace
+HF_TOKEN      = "hf_token"        #  replace
 
 os.environ["WANDB_API_KEY"] = WANDB_API_KEY
 
