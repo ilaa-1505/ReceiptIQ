@@ -131,13 +131,13 @@ streamlit run app.py
 
 - Loss hit 0.086 by step 100 but the model was still outputting `TOTAL TOTAL TOTAL TOTAL...`. A smooth validation curve means nothing if you haven't checked what the model actually generates
 
-- The bug wasn't the architecture or the hyperparameters. It was label alignment. The first version supervised the last N tokens of the sequence instead of the JSON output specifically. Fixing that one thing — finding exactly where the target began in the token sequence — fixed the model
+- The bug wasn't the architecture or the hyperparameters. It was label alignment. The first version supervised the last N tokens of the sequence instead of the JSON output specifically. Fixing that one thing, finding exactly where the target began in the token sequence, fixed the model
 
 - Checkpoints at step 50, 70, 80, 95, and 100 had similar losses but very different outputs. Repetition loops, then partial JSON, then missing fields, then valid structured output. You can't see that transition in a loss curve
 
 - CORD receipts don't have visible vendor names and don't use Indian tax terminology. The model never saw CGST or SGST during training so it doesn't extract them reliably. It performs well on what it was trained on and exactly as expected on what it wasn't
 
-- Item extraction and price extraction generalized well to receipts outside CORD. Vendor identification did not. Knowing where it fails is more useful than knowing it generally works
+- Item extraction and price extraction generalized well to receipts outside CORD. Vendor identification did not.
 
 - Generating synthetic receipts with specific layouts and tax fields was the fastest way to test edge cases without needing labeled data. When you build the receipt yourself, you know exactly what the output should be
 
@@ -148,5 +148,5 @@ streamlit run app.py
 ## What's next
 
 - Store receipts per user with ChromaDB for cross-receipt queries
-- "How much did I spend on food this month?" across all uploaded receipts
-- Category detection — automatically tag receipts as food, transport, groceries
+- "How much did I spend on food this month?" across all uploaded receipts using RAG
+- Category detection automatically tag receipts as food, transport, groceries
