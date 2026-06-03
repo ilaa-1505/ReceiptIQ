@@ -3,7 +3,7 @@ from transformers import PaliGemmaForConditionalGeneration, BitsAndBytesConfig, 
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 
 MODEL_ID  = "google/paligemma-3b-pt-448"
-HF_TOKEN  = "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"         
+HF_TOKEN  = "hf_token"         
 
 
 
